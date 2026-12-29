@@ -178,7 +178,7 @@ export const DashboardPage: React.FC = () => {
   }
 
   return (
-    <div className="theme-teal teal-gradient relative isolate flex min-h-screen w-full flex-col">
+    <div className="dashboard-shell theme-teal teal-gradient relative isolate flex min-h-screen w-full flex-col">
       <div aria-hidden="true" className="pointer-events-none fixed inset-0 z-0 overflow-hidden">
         <img
           src={studentSilhouette}
